@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Register &mdash; Becky Pinder</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<nav>
+<div class="container">
+<a href="index.html" class="nav-logo"><img src="images/logo.png" alt="Becky Pinder"/></a>
+<ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="programs.html">Programs</a></li><li><a href="coaching.html">Coaching</a></li><li><a href="blog.html">Blog</a></li><li><a href="contact.html">Contact</a></li></ul>
+<a href="contact.html" class="nav-cta">Book a Call</a>
+<div class="hamburger" onclick="document.querySelector('.nav-links').classList.toggle('show')"><span></span><span></span><span></span></div>
+</div>
+</nav>
+<div class="auth-page">
+<div class="auth-image"><img src="images/hero.jpg" alt=""/><div class="auth-image-overlay"><blockquote>"When you trust your design, you live in alignment with who you truly are."</blockquote></div></div>
+<div class="auth-form">
+<div class="auth-form-inner">
+<h2>Create Your Account</h2>
+<p class="subtitle">Join the Becky Pinder community and start your journey today.</p>
+<form onsubmit="return false">
+<div class="form-group"><label>Full Name</label><input type="text" placeholder="Enter your full name"/></div>
+<div class="form-group"><label>Email Address</label><input type="email" placeholder="Enter your email address"/></div>
+<div class="form-group"><label>Password</label><input type="password" placeholder="Create your password"/></div>
+<div class="form-group"><label>Confirm Password</label><input type="password" placeholder="Confirm your password"/></div>
+<button class="form-submit">Create Account</button>
+</form>
+<div class="or-divider">or</div>
+<div class="social-login">
+<button class="social-btn">G &nbsp; Continue with Google</button>
+<button class="social-btn">&#63743; &nbsp; Continue with Apple</button>
+</div>
+<p style="text-align:center;margin-top:1.5rem;font-size:.85rem;color:var(--muted)">Already have an account? <a href="login.html" style="color:var(--primary);font-weight:600">Log in</a></p>
+</div>
+</div>
+</div>
+</body></html>
